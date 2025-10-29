@@ -1,0 +1,13 @@
+Repository URL: [your-actual-github-repo-url]
+Student Name: Laurentino Martinez III
+Student ID: N01695662
+Lab: CPAN 213 - Lab 6
+Date: October 29, 2025
+
+Redux Features Implemented:
+- Todo slice with addTodo, toggleTodo, deleteTodo, setFilter actions
+- Store configuration with Redux Toolkit
+- Connected TodoListScreen component using useSelector and useDispatch
+- Filter functionality (all, active, completed)
+- Complete CRUD operations for todos
+- Real-time statistics display
