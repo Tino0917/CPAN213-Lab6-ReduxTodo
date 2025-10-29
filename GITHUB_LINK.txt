@@ -1,4 +1,4 @@
-Repository URL: [your-actual-github-repo-url]
+Repository URL: https://github.com/Tino0917/CPAN213-Lab6-ReduxTodo.git
 Student Name: Laurentino Martinez III
 Student ID: N01695662
 Lab: CPAN 213 - Lab 6
